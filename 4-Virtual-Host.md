@@ -68,8 +68,6 @@ Recarguemos los httpd
 Con esta configuración ya podemos acceder a:
 - http://staging.domain.com/gitea
 
-<p align="center">
-    <img alt="Gitea" src="http://staging.domain.com/gitea/Documentacion/gitea/raw/branch/main/Welcome.png" width="800"/>
-</p>
+
 
 
