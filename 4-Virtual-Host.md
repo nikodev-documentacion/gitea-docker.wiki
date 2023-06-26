@@ -10,7 +10,7 @@ En el archivo app.ini hemos editado la siguiente linea
 
 -----
 
-ROOT_URL         = http://staging.smandes.gov.ar/gitea
+ROOT_URL         = http://staging.domain.com/gitea
 
 -----
 
@@ -30,22 +30,22 @@ Veamos como queda el default.conf de Apache
 
 ```bash
 <VirtualHost *:80>
-        ServerName staging.smandes.gov.ar
-        ServerAlias staging.smandes.gov.ar
+        ServerName staging.domain.com
+        ServerAlias staging.domain.com
 
-        Alias "/inicio" "/home/appsmagob/public_html/home"
+        Alias "/inicio" "/home/usertest/public_html/home"
 
         ProxyRequests Off
         ProxyPreserveHost On
 
 
         AllowEncodedSlashes NoDecode
-        ProxyPass /gitea  http://10.1.0.49:3001 nocanon
+        ProxyPass /gitea  http://domain.com:3001 nocanon
         
 
-        DocumentRoot /home/appsmagob/public_html
-        ErrorLog /home/appsmagob/public_html/logs/error.log
-        CustomLog /home/appsmagob/public_html/logs/requests.log combined
+        DocumentRoot /home/usertest/public_html
+        ErrorLog /home/usertest/public_html/logs/error.log
+        CustomLog /home/usertest/public_html/logs/requests.log combined
 </VirtualHost>
 
 
@@ -66,10 +66,10 @@ Recarguemos los httpd
 ###### Acceso URL
 
 Con esta configuración ya podemos acceder a:
-- http://staging.smandes.gov.ar/gitea
+- http://staging.domain.com/gitea
 
 <p align="center">
-    <img alt="Gitea" src="http://staging.smandes.gov.ar/gitea/Documentacion/gitea/raw/branch/main/Welcome.png" width="800"/>
+    <img alt="Gitea" src="http://staging.domain.com/gitea/Documentacion/gitea/raw/branch/main/Welcome.png" width="800"/>
 </p>
 
 
