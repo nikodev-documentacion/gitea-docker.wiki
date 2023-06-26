@@ -28,7 +28,7 @@ services:
       USER_UID: 1000
       USER_GID: 1000
       GITEA__database__DB_TYPE: postgres
-      GITEA__database__HOST: staging.smandes.gov.ar:5432
+      GITEA__database__HOST: staging.db:5432
       # GITEA__database__HOST: psqldb # conectando por nombre de servicio
       GITEA__database__NAME: giteadb
       GITEA__database__USER: gitea
@@ -64,7 +64,7 @@ servicio de la BD de staging.
 ###### app.ini
 
 ```bash
-APP_NAME = Repositorio MuniSMA
+APP_NAME = Repositorio Verdaccio
 RUN_MODE = prod
 RUN_USER = git
 
@@ -79,8 +79,8 @@ TEMP_PATH = /data/gitea/uploads
 
 [server]
 APP_DATA_PATH    = /data/gitea
-DOMAIN           = staging.smandes.gov.ar
-SSH_DOMAIN       = staging.smandes.gov.ar
+DOMAIN           = staging.domain.com
+SSH_DOMAIN       = staging.domain.com
 HTTP_PORT        = 3000
 ROOT_URL         = http://staging.smandes.gov.ar/gitea
 DISABLE_SSH      = false
@@ -93,7 +93,7 @@ OFFLINE_MODE     = false
 [database]
 PATH     = /data/gitea/gitea.db
 DB_TYPE  = postgres
-HOST     = staging.smandes.gov.ar:5432
+HOST     = staging.domain.com:5432
 NAME     = giteadb
 USER     = gitea
 PASSWD   = gitea
@@ -147,11 +147,11 @@ PATH = /data/git/lfs
 
 [mailer]
 ENABLED   = true
-SMTP_ADDR = smtp.sma.gob.ar
+SMTP_ADDR = smtp.domain.com
 SMTP_PORT = 465
-FROM      = no-responder@notificaciones.sma.gob.ar
-USER      = no-responder@notificaciones.sma.gob.ar
-PASSWD    = nygna4-fonwyx-bYncu
+FROM      = no-responder@notificaciones.domain.com
+USER      = no-responder@notificaciones.domain.com
+PASSWD    = nygna4-yyyyyy-hhhhhh
 
 [openid]
 ENABLE_OPENID_SIGNIN = true
@@ -177,5 +177,5 @@ configurado por primera vez.
 ###### Ubicación del directorio
 
 El directorio de implementación de Gitea se encuentra en:
-- /home/appsmagob/Docker/Gitea_Repository
+- /home/usertest/Docker/Gitea_Repository
 
